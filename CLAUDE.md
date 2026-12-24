@@ -40,5 +40,5 @@ filescout/
 
 ## Code Review
 
-Every PR gets a CodeRabbit review of its head commit before merge; Greptile only on request.
+CodeRabbit and Greptile are advisory and run only on request; CI is the merge gate.
 Commands and rules: `docs/agents/code-review.md`.

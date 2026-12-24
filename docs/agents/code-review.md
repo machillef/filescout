@@ -3,12 +3,10 @@
 Both are advisory: they never gate a merge, CI does. Verify every finding against the code before fixing it,
 and skip the ones that are wrong.
 
-## CodeRabbit: every PR
+## CodeRabbit: on request only
 
-Every PR gets a full CodeRabbit review of its latest commit before it is merged. The repository is public,
-so the review is free. `.coderabbit.yaml` turns on automatic reviews and never pauses them, but CodeRabbit
-only reviews public repositories with fewer than 10 stars on request. So after opening a PR, and again after
-the last push before merging, check that a review covers the head commit; if not, ask for one:
+CodeRabbit reviews a PR only when the user asks for it; `.coderabbit.yaml` keeps automatic reviews off. The
+repository is public, so the review is free. To request one:
 
 ```
 gh pr comment <n> --body "@coderabbitai review"
